@@ -1,0 +1,48 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class SalesInvoiceMaterial extends Model
+{
+    protected $table = 'sales_invoice_materials';
+
+    protected $fillable = [
+        'invoice_number',
+        'customer_id', 'invoice_date','vehicle_no', 'invoice_due_days', 'status', 'company_id', 'financial_year_id', 'created_by', 'updated_by'
+        ,'freight_credit_to','is_weighbridge','broker_id','broker_rate','calculation_method','broker_amount','comments'
+    ];
+
+
+    // Define the relationship with invoice items
+    public function items()
+    {
+        return $this->hasMany(SalesInvoiceItemMaterial::class, 'sales_invoice_id');
+    }
+
+    // Define the relationship with the company
+    public function company()
+    {
+        return $this->belongsTo(Company::class);
+    }
+
+    // Define the relationship with users for created by
+    public function createdBy()
+    {
+        return $this->belongsTo(User::class, 'created_by');
+    }
+
+    // Define the relationship with users for updated by
+    public function updatedBy()
+    {
+        return $this->belongsTo(User::class, 'updated_by');
+    }
+
+    public function customer()
+    {
+        return $this->belongsTo(ChartOfAccount::class, 'customer_id');
+    }
+
+
+}
