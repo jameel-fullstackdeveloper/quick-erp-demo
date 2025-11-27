@@ -8,20 +8,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
-<body class="bg-gray-100 min-h-screen flex flex-col items-center p-4">
-
-<!-- Header Section -->
-<header class="w-full bg-white shadow-md p-4">
-    <div class="flex justify-between items-center">
-        <div class="flex items-center space-x-2 font-bold text-xl">
-            <img src="{{ asset('images/logo-sm-1.png') }}" alt="logo" class="w-12 h-auto sm:w-10 md:w-10" />
-        </div>
-        <div class="flex-1 text-center font-bold text-xl">
-            QuickERP
-        </div>
-        <nav class="flex space-x-6"></nav>
-    </div>
-</header>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
 
 <!-- Main Content Section -->
 <div class="bg-white shadow-md rounded-lg w-full max-w-md sm:max-w-lg p-6 mt-4">
@@ -47,14 +34,6 @@
         </div>
     </div>
 </div>
-
-<!-- Footer Section -->
-<footer class="bg-white shadow-md w-full p-4 mt-auto">
-    <div class="flex justify-between items-center text-sm text-gray-600">
-        <p>&copy; {{ date('Y') }} QuickERP</p>
-        <p>Jameel Ahmed | 923453569417</p>
-    </div>
-</footer>
 
 </body>
 </html>
