@@ -29,7 +29,9 @@ class RestrictIP
 
        // Check if the request IP is in the allowed list
        if (!in_array($request->ip(), $allowedIps)) {
-            abort(Response::HTTP_FORBIDDEN, 'Your IP is not allowed.Contact to Administrator');
+            return response()->view('errors.ip-blocked', [
+                'ip' => $request->ip()
+            ], Response::HTTP_FORBIDDEN);
         }
 
         return $next($request);

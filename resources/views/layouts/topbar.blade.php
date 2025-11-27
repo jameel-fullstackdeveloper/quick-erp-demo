@@ -79,7 +79,7 @@
                         alt="Avatar" class="image avatar-xs rounded-circle" style="width:50px;height:50px;margin-right:10px;">
                         </h5></td>
                         <td>
-                            <h4 class="text-success fw-bold fs-18 pt-2 text-uppercase">{{ $company->name  }} <span class="fs-12 text-muted" style="font-weight:600;font-size:12px;color:#555;text-transform:none;" >, {{ $company->address  }}</span> </h4>
+                            <h4 class="text-success fw-bold fs-18 pt-2 text-uppercase">{{ $company->name ?? ''  }} <span class="fs-12 text-muted" style="font-weight:600;font-size:12px;color:#555;text-transform:none;" >, {{ $company->address ?? ''  }}</span> </h4>
                         </td>
                     </tr>
                 </table>

@@ -38,7 +38,7 @@
 @endphp
 
 
-@if($company->type=="Feed Mill")
+@if($company && $company->type=="Feed Mill")
     <livewire:dashboard />
 
     @if(auth()->user()->hasRole(['Administrator', 'Super Admin']))
